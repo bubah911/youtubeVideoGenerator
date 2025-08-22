@@ -165,6 +165,8 @@ def main():
 
         # Clean up temp directory
         import shutil
+import utils.transport
+import utils.session
         shutil.rmtree(temp_dir, ignore_errors=True)
 
         logger.info("Video assembly completed successfully")
